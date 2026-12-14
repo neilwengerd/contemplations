@@ -1,0 +1,109 @@
+/*
+  Contemplations
+  Fonts: the Figma boards use Test Martina Plantijn, Founders Grotesk and Founders Grotesk Mono.
+  Drop licensed web versions (woff2) into /fonts using the file names below and they load automatically.
+  Until then the fallback stacks are used.
+*/
+@font-face { font-family: "Martina Plantijn"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("fonts/MartinaPlantijn-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Martina Plantijn"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("fonts/MartinaPlantijn-Italic.woff2") format("woff2"); }
+@font-face { font-family: "Founders Grotesk"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("fonts/FoundersGrotesk-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Founders Grotesk Mono"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("fonts/FoundersGroteskMono-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Founders Grotesk Mono"; font-weight: 500; font-style: normal; font-display: swap;
+  src: url("fonts/FoundersGroteskMono-Medium.woff2") format("woff2"); }
+
+:root {
+  --bg: #f5f1e9;
+  --green: #0a3420;
+  --olive: #69802e;
+  --hair: #cbc9c4;
+  --pad: 29.5px;
+  --top: 28px;
+  --serif: "Martina Plantijn", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --grotesk: "Founders Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "Founders Grotesk Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--bg);
+  color: var(--green);
+  font-family: var(--serif);
+  font-weight: 400;
+  max-width: 430px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: calc(var(--top) + env(safe-area-inset-top)) calc(var(--pad) + env(safe-area-inset-right))
+           calc(88px + env(safe-area-inset-bottom)) calc(var(--pad) + env(safe-area-inset-left));
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:active { opacity: 0.6; }
+
+/* header */
+.head { display: flex; align-items: center; height: 45.4px; margin-bottom: 72.4px; }
+.sig { display: block; flex: none; }
+.sig img { display: block; width: 45.8px; height: 45.4px; }
+.head-rule { margin-left: auto; margin-right: 9px; width: 78.3px; border-top: 0.5px solid var(--olive); }
+.wordmark { font: 500 12px/16px var(--mono); letter-spacing: 1.2px; text-transform: uppercase; color: var(--olive); white-space: nowrap; }
+
+/* label row: italic label, rule, mono tag */
+.label-row { display: flex; align-items: flex-start; }
+.label { flex: 0 0 110px; font: italic 400 16px/16px var(--serif); letter-spacing: 0.16px; color: var(--olive); white-space: nowrap; }
+.row-rule { flex: 1; min-width: 12px; margin-top: 11px; margin-right: 10px; border-top: 0.5px solid var(--olive); }
+.tag { margin-top: 6px; font: 400 10px/10px var(--mono); letter-spacing: 0.5px; text-transform: uppercase; color: var(--olive); white-space: nowrap; }
+
+/* type */
+.t28 { font: 400 28px/32px var(--serif); letter-spacing: -0.28px; }
+.t36 { font: 400 36px/32px var(--serif); letter-spacing: -0.36px; }
+.t36.two { line-height: 42px; }
+.t36.it { font-style: italic; color: var(--olive); }
+.t16 { font: 400 16px/32px var(--serif); letter-spacing: -0.16px; }
+.num { font: 400 21px/20px var(--grotesk); letter-spacing: 0.21px; color: var(--olive); white-space: nowrap; }
+.num2 { font: 400 21px/22px var(--grotesk); letter-spacing: 0.21px; color: var(--olive); text-align: right; white-space: nowrap; }
+
+/* home */
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.row.end { align-items: flex-end; }
+.home-sec { display: block; }
+.home-sec + .home-sec { padding-top: 40px; }
+.s-ennea { padding-bottom: 39.5px; border-bottom: 0.5px solid var(--hair); }
+.s-gk { padding-bottom: 45.5px; border-bottom: 0.5px solid var(--hair); }
+.home-sec .row.first, .home-sec .list { margin-top: 15px; }
+.list .row { height: 32px; }
+.hd-lines { margin-top: 39.5px; }
+.cross { margin-top: 12px; }
+
+/* gene keys index */
+.gk-list { margin-top: 22.5px; }
+.gk-row { display: block; padding: 21.5px 0; border-bottom: 0.5px solid var(--hair); }
+.gk-row:last-child { border-bottom: 0; }
+.gk-top { display: flex; justify-content: space-between; align-items: baseline; height: 32px; }
+.sub { margin-top: 11px; }
+
+/* detail pages */
+.title-block { margin-top: 22px; }
+.intro { margin-top: 66px; font: 400 18px/26px var(--serif); letter-spacing: -0.18px; }
+.sec { position: relative; margin-top: 88px; }
+.eyebrow { font: 400 10px/16px var(--mono); letter-spacing: 1px; text-transform: uppercase; color: var(--olive); margin-bottom: 13px; }
+.sec .t36 { margin-bottom: 33px; }
+.body p { font: 400 18px/26px var(--serif); letter-spacing: -0.18px; min-height: 26px; }
+.mark { position: absolute; right: 0; display: block; }
+.mark-shadow, .mark-gift { width: 18px; height: 12px; }
+.mark-siddhi, .mark-ching { width: 26px; height: 26px; }
+.mark-shadow { top: 2px; }
+.mark-gift { top: -1px; }
+.mark-siddhi { top: -2px; }
+.mark-ching { top: -5px; }
